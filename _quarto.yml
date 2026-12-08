@@ -12,6 +12,7 @@ resources:
 
 website:
   title: "Jiakai Chen"
+  favicon: favicon.ico
 
 format:
   html:
